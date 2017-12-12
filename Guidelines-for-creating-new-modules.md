@@ -1,0 +1,3 @@
+## Naming convensions
+
+## General guidelines
